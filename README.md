@@ -24,7 +24,7 @@
 ##  Быстрый старт
 
 # 1. Клонировать репозиторий
-git clone https://github.com/ваш-логин/aviation-services-mvp.git
+git clone 
 cd aviation-services-mvp
 
 # 2. Установить зависимости
